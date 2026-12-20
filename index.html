@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Every web lead answered in under 60 seconds · Live demo</title>
+  <meta name="description" content="Try an AI lead responder for real estate agencies: fill in the form and get a personal email reply within a minute.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <div class="preview-bar" id="previewBar" hidden>
+    Preview mode: replies are scripted and no email is sent. Add your Apps Script URL in <code>config.js</code> to go live.
+  </div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+        <span data-cfg="SERVICE_NAME">Instant Lead Agent</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#try">Try it</a>
+        <a href="agency.html" class="chat-link">Chat demo</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" data-href="CALL_BOOKING_URL" href="#" target="_blank" rel="noopener">Book a 15-min call</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span>Live demo · Real estate agencies</span>
+          <h1>Every web lead answered in <em>under 60 seconds</em>, day or night.</h1>
+          <p class="lede">An AI assistant that replies to your website leads by email and chat, asks the right questions, hands over your booking link and alerts your agent the moment a lead is hot. Even at 11:48 PM.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent" href="#try">Try it on your phone
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14m0 0 5-5m-5 5-5-5"/></svg></a>
+            <a class="btn btn-ghost chat-link" href="agency.html">Chat with the demo agency
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+          <ul class="proof">
+            <li><b>&lt; 60s</b><span>first reply, 24/7</span></li>
+            <li><b>5</b><span>qualifying questions</span></li>
+            <li><b>0</b><span>leads left waiting overnight</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Animation: a lead submitted at 11:48 PM gets a reply in 38 seconds and the agent receives a hot-lead alert">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="lock-time">11:48</div>
+              <div class="lock-date">Thursday, late night</div>
+              <div class="notif n1">
+                <div class="notif-head"><span class="app-ic mail"></span>Mail<span class="when">now</span></div>
+                <div class="notif-title">Sunny at Sunbelt Nest Realty</div>
+                <div class="notif-body">Hi Sam, good news: the Seminole Heights bungalow is still available. Are you pre-approved, and when are you hoping to move?</div>
+              </div>
+              <div class="notif n2">
+                <div class="notif-head"><span class="app-ic mail"></span>Mail<span class="when">now</span></div>
+                <div class="notif-title">Sunny at Sunbelt Nest Realty</div>
+                <div class="notif-body">Perfect, 2 months works well. Grab a time with Maya here: cal.com/…/showing</div>
+              </div>
+            </div>
+          </div>
+          <div class="float f-timer"><span class="pulse"></span>Lead in 11:48:02 PM → replied <b>38s</b></div>
+          <div class="float f-hot">
+            <div class="f-hot-tag">Hot lead · to Maya</div>
+            <div class="f-hot-name">Sam Rivera</div>
+            <div class="f-hot-meta">Seminole Heights · $500k · 2 months · pre-approved</div>
+          </div>
+          <div class="float f-sheet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10 3 3 7-7"/></svg>Row added to Leads sheet</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="section video-section" id="video">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="kicker">2-minute walkthrough</span>
+          <h2>Watch a lead get answered at 11:48 PM</h2>
+        </div>
+        <div class="video-frame" id="videoFrame">
+          <div class="video-placeholder">
+            <button class="play" type="button" aria-label="Video coming soon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+            <p>Form at 11:48 PM → reply in under a minute → questions → booking → agent alert → Sheet row.</p>
+            <small>Video goes here (YouTube unlisted or Loom).</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRY IT -->
+    <section class="section try" id="try">
+      <div class="wrap try-grid">
+        <div class="try-copy">
+          <span class="kicker">Demo A · Instant lead responder</span>
+          <h2>Try it on your phone.</h2>
+          <p>Fill this in the way a buyer or seller would on your website. You'll get a personal email reply <b>within a minute</b>. Reply to it and the conversation keeps going.</p>
+          <ol class="steps">
+            <li><span>1</span><div><b>Send an inquiry</b>Use a real inbox you can check. Pretend to be a buyer or seller.</div></li>
+            <li><span>2</span><div><b>Watch the clock</b>The reply lands in seconds, written for what you actually asked.</div></li>
+            <li><span>3</span><div><b>Reply to the email</b>It asks about budget and timing, then offers a booking link. Replies to your replies arrive within about 5 minutes in this free demo.</div></li>
+          </ol>
+          <p class="fine">Demo agency, not a real brokerage. Don't enter real client details. Demo data is deleted after 30 days.</p>
+        </div>
+
+        <div class="card form-card" id="formCard">
+          <form id="leadForm" novalidate>
+            <div class="form-head">
+              <div>
+                <div class="form-title">Contact Sunbelt Nest Realty</div>
+                <div class="form-sub">Demo agency · Tampa Bay, FL</div>
+              </div>
+              <span class="badge-live">Replies in &lt; 60s</span>
+            </div>
+
+            <div class="field-row">
+              <label class="field"><span>Your name</span><input name="name" autocomplete="name" required placeholder="Sam Rivera"></label>
+              <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com"></label>
+            </div>
+
+            <fieldset class="field">
+              <legend>I'm looking to</legend>
+              <div class="seg" role="radiogroup">
+                <label><input type="radio" name="intent" value="buy" checked><span>Buy</span></label>
+                <label><input type="radio" name="intent" value="sell"><span>Sell</span></label>
+                <label><input type="radio" name="intent" value="buy and sell"><span>Both</span></label>
+              </div>
+            </fieldset>
+
+            <label class="field"><span>Area</span>
+              <select name="area">
+                <option value="">Anywhere in Tampa Bay</option>
+                <option>Seminole Heights</option>
+                <option>Downtown / Channel District</option>
+                <option>Westchase</option>
+                <option>Brandon</option>
+                <option>Riverview</option>
+                <option>St. Petersburg</option>
+              </select>
+            </label>
+
+            <label class="field"><span>Message</span>
+              <textarea name="message" rows="3" maxlength="1000" placeholder="Is the Seminole Heights bungalow still available? We're pre-approved and hoping to move this spring."></textarea>
+            </label>
+
+            <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+
+            <label class="check">
+              <input type="checkbox" name="consent" required>
+              <span>Send me a demo reply by email. I understand this is a demo and I won't enter real client details.</span>
+            </label>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <button class="btn btn-accent btn-block" type="submit" id="submitBtn">Send my inquiry</button>
+          </form>
+
+          <!-- Working state -->
+          <div class="state working" id="stateWorking" hidden>
+            <div class="stopwatch"><span id="sw">0.0</span><small>s</small></div>
+            <ul class="progress">
+              <li data-step="0">Lead received</li>
+              <li data-step="1">Agent reading your message</li>
+              <li data-step="2">Writing a personal reply</li>
+              <li data-step="3">Sending to your inbox</li>
+            </ul>
+          </div>
+
+          <!-- Done state -->
+          <div class="state done" id="stateDone" hidden>
+            <div class="done-ic"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></div>
+            <div class="done-time">Replied in <b id="doneSeconds">0</b> seconds</div>
+            <p id="doneMsg">Check your inbox. If it's not in Primary, look in Promotions. Reply to the email to keep the conversation going.</p>
+            <div class="done-actions">
+              <a class="btn btn-dark chat-link" href="agency.html">Now try the chat demo</a>
+              <button class="btn btn-ghost" type="button" id="againBtn">Send another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section how" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">What it does in those 60 seconds</span>
+          <h2>Built to do what your best agent would do, at 11 PM</h2>
+        </div>
+        <div class="cap-grid">
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h3>Replies in seconds</h3><p>Every web lead gets a personal reply in under a minute, nights and weekends included.</p></article>
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></div><h3>Sounds like your agency</h3><p>Answers what they actually asked, in your voice, using your real listings. Replies in Spanish too.</p></article>
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div><h3>Qualifies</h3><p>Buy or sell, area, budget, timeline, pre-approved. Two questions at a time, never a form-like interrogation.</p></article>
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Books the showing</h3><p>Hands over your Calendly or Cal.com link the moment the lead is ready.</p></article>
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><path d="M12 2c1 3 4 4.5 4 8.5a4 4 0 0 1-8 0c0-1.6.7-2.8 1.5-3.7C9.9 9 11 9 11 9s-.5-4 1-7Z"/><path d="M6 15a6 6 0 0 0 12 0"/></svg></div><h3>Alerts your agent</h3><p>Hot leads arrive in your agent's inbox with a one-paragraph summary and the full conversation.</p></article>
+          <article class="cap"><div class="cap-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></div><h3>Logs every lead</h3><p>Every lead lands as a row in a Google Sheet you own: fields, status, reply time, transcript.</p></article>
+          <article class="cap cap-wide"><div class="cap-ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Stays safe</h3><p>Hands Fair Housing topics to a human, never quotes home values or loan terms, says it's an AI when asked, and stops instantly on "stop".</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHEET PREVIEW -->
+    <section class="section sheet-section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">What lands in your Sheet</span>
+          <h2>Open one tab and see every lead, scored</h2>
+        </div>
+        <div class="sheet" role="table" aria-label="Example rows from the Leads sheet">
+          <div class="sheet-bar"><span class="sheet-dot"></span><span class="sheet-dot"></span><span class="sheet-dot"></span><span class="sheet-name">Leads</span></div>
+          <div class="sheet-scroll">
+            <table>
+              <thead><tr><th>Time</th><th>Source</th><th>Name</th><th>Buy/Sell</th><th>Area</th><th>Budget</th><th>Timeline</th><th>Pre-approved</th><th>Status</th><th>1st reply</th></tr></thead>
+              <tbody>
+                <tr><td>11:48 PM</td><td>Form</td><td>Sam Rivera</td><td>Buy</td><td>Seminole Heights</td><td>$500k</td><td>2 months</td><td>Yes</td><td><span class="pill hot">Hot</span></td><td>38s</td></tr>
+                <tr><td>10:12 PM</td><td>Chat</td><td>Dana Cole</td><td>Sell</td><td>Brandon</td><td>—</td><td>Spring</td><td>—</td><td><span class="pill q">Qualifying</span></td><td>2.1s</td></tr>
+                <tr><td>7:03 PM</td><td>Form</td><td>Luis Ortega</td><td>Buy</td><td>Riverview</td><td>$350k</td><td>6 months</td><td>No</td><td><span class="pill q">Qualifying</span></td><td>41s</td></tr>
+                <tr><td>6:40 PM</td><td>Chat</td><td>Website visitor</td><td>Buy</td><td>Brandon</td><td>—</td><td>—</td><td>—</td><td><span class="pill ho">Handoff</span></td><td>1.8s</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFER -->
+    <section class="section offer" id="offer">
+      <div class="wrap offer-grid">
+        <div>
+          <span class="kicker light">For independent agencies</span>
+          <h2>What's included</h2>
+          <ul class="included" id="included"></ul>
+        </div>
+        <div class="offer-card">
+          <p class="offer-line" data-cfg="OFFER_LINE"></p>
+          <a class="btn btn-accent btn-block" data-href="CALL_BOOKING_URL" href="#" target="_blank" rel="noopener">Book a 15-minute call</a>
+          <p class="offer-note">On the call you test it from your own phone, with your agency's name on it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about">
+      <div class="wrap about-grid">
+        <div class="about-card">
+          <div class="avatar" id="founderInitials">YN</div>
+          <div>
+            <div class="about-name" data-cfg="FOUNDER_NAME"></div>
+            <p data-cfg="FOUNDER_BIO"></p>
+          </div>
+        </div>
+        <div class="privacy">
+          <h3>Privacy</h3>
+          <p>This is a demo with a fictional agency. Please don't enter real client details. Demo data is deleted after 30 days, and replying "stop" ends all messages.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>"Sunbelt Nest Realty" is a demo agency, not a real brokerage.</span>
+      <span>© <span id="year"></span> <span data-cfg="SERVICE_NAME"></span></span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="landing.js"></script>
+</body>
+</html>
